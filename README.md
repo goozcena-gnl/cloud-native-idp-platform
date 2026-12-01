@@ -172,6 +172,7 @@ Documentation:
 - [Developer Golden Path](docs/DEVELOPER_GOLDEN_PATH.md)
 - [Production Readiness Scorecard](docs/PRODUCTION_READINESS_SCORECARD.md)
 - [Developer Portal with Backstage](docs/DEVELOPER_PORTAL_BACKSTAGE.md)
+- [Developer portal accessibility and known limitations](ACCESSIBILITY.md)
 
 ## Validation model
 
