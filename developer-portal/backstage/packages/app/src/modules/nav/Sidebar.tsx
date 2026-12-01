@@ -21,8 +21,9 @@ export const SidebarContent = NavContentBlueprint.make({
         <SidebarItem icon={() => item.icon} to={item.href} text={item.title} />
       ));
 
-      // Skipped items
-      nav.take('page:search'); // Using search modal instead
+      // These entries have dedicated controls below.
+      nav.take('page:search');
+      nav.take('page:notifications');
 
       return (
         <Sidebar>
