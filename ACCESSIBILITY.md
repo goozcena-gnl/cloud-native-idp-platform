@@ -18,7 +18,7 @@ The December 2026 baseline used Backstage 1.52.0, Playwright 1.61.1 and Chromium
 
 ## Known limitations
 
-Opening a result immediately after typing can lose the pending query on return. Focus returned to the document body when the entity page opened and again after returning to catalog results. The global search dialog lacked an accessible name. The catalog contained nested interactive sort controls. In the template wizard the first required field received a native validation message, but its input lacked a programmatic link to the visible instructions. Automated checks also identified contrast and control-size concerns. The local findings cover selected states in the light and dark themes. Screen reader announcements and production behavior remain unverified.
+Opening a result immediately after typing can lose the pending query on return. Focus returned to the document body when the entity page opened and again after returning to catalog results. The baseline global search dialog lacked an accessible name. The sidebar now supplies the localized search label on the dialog. The plugin still sets a modal ARIA attribute on the surrounding presentation element. The catalog contained nested interactive sort controls. In the template wizard the first required field received a native validation message, but its input lacked a programmatic link to the visible instructions. Automated checks also identified contrast and control-size concerns. The local findings cover selected states in the light and dark themes. Screen reader announcements and production behavior remain unverified.
 
 ## Reproducing the checks
 

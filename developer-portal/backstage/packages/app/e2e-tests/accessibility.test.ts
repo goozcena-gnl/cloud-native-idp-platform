@@ -33,10 +33,10 @@ test('Escape returns global search focus to its sidebar button', async ({
   });
   await trigger.focus();
   await page.keyboard.press('Enter');
-  const dialog = page.getByRole('dialog');
+  const dialog = page.getByRole('dialog', { name: 'Search', exact: true });
   await expect(dialog.getByRole('textbox')).toBeFocused();
   await page.keyboard.press('Escape');
-  await expect(dialog).toBeHidden();
+  await expect(page.getByRole('dialog')).toBeHidden();
   await expect(trigger).toBeFocused();
 });
 

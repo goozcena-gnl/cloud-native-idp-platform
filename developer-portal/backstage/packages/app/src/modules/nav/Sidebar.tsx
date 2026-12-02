@@ -10,9 +10,40 @@ import { NavContentBlueprint } from '@backstage/plugin-app-react';
 import { SidebarLogo } from './SidebarLogo';
 import MenuIcon from '@material-ui/icons/Menu';
 import SearchIcon from '@material-ui/icons/Search';
-import { SidebarSearchModal } from '@backstage/plugin-search';
+import {
+  SidebarSearchModal,
+  searchTranslationRef,
+} from '@backstage/plugin-search';
+import { useTranslationRef } from '@backstage/frontend-plugin-api';
+import { ThemeProvider, type Theme } from '@material-ui/core/styles';
 import { UserSettingsSignInAvatar } from '@backstage/plugin-user-settings';
 import { NotificationsSidebarItem } from '@backstage/plugin-notifications';
+
+function NamedSearchModal() {
+  const { t } = useTranslationRef(searchTranslationRef);
+  const label = t('sidebarSearchModal.title');
+
+  // In Material UI 4 the dialog role is on the paper inside the modal.
+  return (
+    <ThemeProvider
+      theme={(theme: Theme) => ({
+        ...theme,
+        props: {
+          ...theme.props,
+          MuiDialog: {
+            ...theme.props?.MuiDialog,
+            PaperProps: {
+              ...theme.props?.MuiDialog?.PaperProps,
+              'aria-label': label,
+            },
+          },
+        },
+      })}
+    >
+      <SidebarSearchModal />
+    </ThemeProvider>
+  );
+}
 
 export const SidebarContent = NavContentBlueprint.make({
   params: {
@@ -29,7 +60,7 @@ export const SidebarContent = NavContentBlueprint.make({
         <Sidebar>
           <SidebarLogo />
           <SidebarGroup label="Search" icon={<SearchIcon />} to="/search">
-            <SidebarSearchModal />
+            <NamedSearchModal />
           </SidebarGroup>
           <SidebarDivider />
           <SidebarGroup label="Menu" icon={<MenuIcon />}>
