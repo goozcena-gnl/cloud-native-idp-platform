@@ -96,13 +96,23 @@ Backstage stack validated successfully.
 
 ### 1. Argo CD Backstage application synced and healthy
 
+[View the Backstage application sync and health status in Argo CD](assets/developer-portal/01-argocd-backstage-synced.png).
+
 ### 2. Backstage stack validation
+
+[Read the retained Backstage stack check output](assets/developer-portal/02-backstage-stack-validation.png).
 
 ### 3. Backstage UI home
 
+[View the local Backstage landing page](assets/developer-portal/03-backstage-ui-home.png).
+
 ### 4. demo-grpc catalog entity
 
+[View the demo-grpc entity in the software catalog](assets/developer-portal/04-backstage-demo-grpc-catalog-entity.png).
+
 ### 5. Argo CD Backstage resource tree
+
+[View the resource tree for the retained Backstage deployment](assets/developer-portal/05-argocd-backstage-resource-tree.png).
 
 ## Software Template
 

@@ -22,9 +22,9 @@ spec:
         - description
       properties:
         name:
-          title: Service name
+          title: Service name (for example, demo-grpc)
           type: string
-          description: Unique service name.
+          description: Use lowercase letters or digits. Separate words with a single hyphen.
           pattern: '^([a-z0-9]+)(-[a-z0-9]+)*$'
         description:
           title: Description
